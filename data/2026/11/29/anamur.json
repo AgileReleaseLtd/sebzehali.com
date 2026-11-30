@@ -1,0 +1,28 @@
+{
+ "city": "anamur",
+ "date": "2026-11-29",
+ "source": "https://www.mersin.bel.tr/hal-fiyatlari",
+ "fetched_at": "2026-11-30T16:54:29+00:00",
+ "items": [
+  {
+   "raw": "ÇİLEK",
+   "product": "cilek",
+   "variety": "",
+   "unit": "kg",
+   "min": 100.0,
+   "max": 355.0,
+   "avg": 291.83,
+   "category": "meyve"
+  },
+  {
+   "raw": "DUT (KARA)",
+   "product": "dut",
+   "variety": "Kara",
+   "unit": "kg",
+   "min": 100.0,
+   "max": 105.0,
+   "avg": 101.51,
+   "category": "meyve"
+  }
+ ]
+}
