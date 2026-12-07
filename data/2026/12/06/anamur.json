@@ -1,0 +1,68 @@
+{
+ "city": "anamur",
+ "date": "2026-12-06",
+ "source": "https://www.mersin.bel.tr/hal-fiyatlari",
+ "fetched_at": "2026-12-07T16:58:49+00:00",
+ "items": [
+  {
+   "raw": "AVOKADO",
+   "product": "avokado",
+   "variety": "",
+   "unit": "adet",
+   "min": 34.0,
+   "max": 34.0,
+   "avg": 34.0,
+   "category": "meyve"
+  },
+  {
+   "raw": "ÇİLEK",
+   "product": "cilek",
+   "variety": "",
+   "unit": "kg",
+   "min": 210.0,
+   "max": 350.0,
+   "avg": 311.76,
+   "category": "meyve"
+  },
+  {
+   "raw": "DUT (KARA)",
+   "product": "dut",
+   "variety": "Kara",
+   "unit": "kg",
+   "min": 100.0,
+   "max": 150.0,
+   "avg": 114.73,
+   "category": "meyve"
+  },
+  {
+   "raw": "KAMKAT",
+   "product": "kamkat",
+   "variety": "",
+   "unit": "kg",
+   "min": 50.0,
+   "max": 65.0,
+   "avg": 53.7,
+   "category": "meyve"
+  },
+  {
+   "raw": "MUZ (MUZ YERLİ(ANAMUR))",
+   "product": "muz",
+   "variety": "Muz yerli anamur",
+   "unit": "kg",
+   "min": 23.0,
+   "max": 63.0,
+   "avg": 50.46,
+   "category": "meyve"
+  },
+  {
+   "raw": "PİTAHAYA",
+   "product": "pitahaya",
+   "variety": "",
+   "unit": "adet",
+   "min": 190.0,
+   "max": 190.0,
+   "avg": 190.0,
+   "category": "meyve"
+  }
+ ]
+}
