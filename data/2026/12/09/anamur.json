@@ -1,0 +1,38 @@
+{
+ "city": "anamur",
+ "date": "2026-12-09",
+ "source": "https://www.mersin.bel.tr/hal-fiyatlari",
+ "fetched_at": "2026-12-09T18:57:24+00:00",
+ "items": [
+  {
+   "raw": "ÇİLEK",
+   "product": "cilek",
+   "variety": "",
+   "unit": "kg",
+   "min": 80.0,
+   "max": 320.0,
+   "avg": 289.37,
+   "category": "meyve"
+  },
+  {
+   "raw": "DUT (KARA)",
+   "product": "dut",
+   "variety": "Kara",
+   "unit": "kg",
+   "min": 100.0,
+   "max": 120.0,
+   "avg": 114.24,
+   "category": "meyve"
+  },
+  {
+   "raw": "MUZ (MUZ YERLİ(ANAMUR))",
+   "product": "muz",
+   "variety": "Muz yerli anamur",
+   "unit": "kg",
+   "min": 45.0,
+   "max": 70.0,
+   "avg": 56.11,
+   "category": "meyve"
+  }
+ ]
+}
