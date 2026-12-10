@@ -1,0 +1,48 @@
+{
+ "city": "erdemli",
+ "date": "2026-12-10",
+ "source": "https://www.mersin.bel.tr/hal-fiyatlari",
+ "fetched_at": "2026-12-10T20:52:19+00:00",
+ "items": [
+  {
+   "raw": "LİMON",
+   "product": "limon",
+   "variety": "",
+   "unit": "kg",
+   "min": 17.6,
+   "max": 22.0,
+   "avg": 21.07,
+   "category": "meyve"
+  },
+  {
+   "raw": "MANDALİNA",
+   "product": "mandalina",
+   "variety": "",
+   "unit": "kg",
+   "min": 8.0,
+   "max": 26.0,
+   "avg": 21.66,
+   "category": "meyve"
+  },
+  {
+   "raw": "DOMATES",
+   "product": "domates",
+   "variety": "",
+   "unit": "kg",
+   "min": 57.0,
+   "max": 57.0,
+   "avg": 57.0,
+   "category": "sebze"
+  },
+  {
+   "raw": "SALATALIK",
+   "product": "salatalik",
+   "variety": "",
+   "unit": "kg",
+   "min": 115.0,
+   "max": 115.0,
+   "avg": 115.0,
+   "category": "sebze"
+  }
+ ]
+}
