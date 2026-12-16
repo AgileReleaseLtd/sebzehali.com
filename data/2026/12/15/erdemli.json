@@ -1,0 +1,18 @@
+{
+ "city": "erdemli",
+ "date": "2026-12-15",
+ "source": "https://www.mersin.bel.tr/hal-fiyatlari",
+ "fetched_at": "2026-12-16T01:09:25+00:00",
+ "items": [
+  {
+   "raw": "DOMATES",
+   "product": "domates",
+   "variety": "",
+   "unit": "kg",
+   "min": 35.0,
+   "max": 40.0,
+   "avg": 37.0,
+   "category": "sebze"
+  }
+ ]
+}
