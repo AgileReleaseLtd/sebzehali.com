@@ -679,7 +679,7 @@
    "product": "patlican",
    "variety": "Kuru",
    "unit": "kg",
-   "min": 0.0,
+   "min": 200.0,
    "max": 200.0,
    "avg": null,
    "category": "sebze"

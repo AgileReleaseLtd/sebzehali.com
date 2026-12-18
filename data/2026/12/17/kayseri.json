@@ -75,42 +75,12 @@
    "category": "meyve"
   },
   {
-   "raw": "Badem Çağla",
-   "product": "badem",
-   "variety": "Çağla",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Böğürtlen",
-   "product": "bogurtlen",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Çilek",
    "product": "cilek",
    "variety": "",
    "unit": "kg",
    "min": 300.0,
    "max": 400.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Karadut",
-   "product": "dut",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "meyve"
   },
@@ -175,16 +145,6 @@
    "category": "meyve"
   },
   {
-   "raw": "Elma Pikleydi",
-   "product": "elma",
-   "variety": "Pikleydi",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Elma Starking",
    "product": "elma",
    "variety": "Starking",
@@ -201,36 +161,6 @@
    "unit": "kg",
    "min": 75.0,
    "max": 90.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Erik Can",
-   "product": "erik",
-   "variety": "Can",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Erik Mürdüm",
-   "product": "erik",
-   "variety": "Mürdüm",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Erik Papaz",
-   "product": "erik",
-   "variety": "Papaz",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "meyve"
   },
@@ -255,42 +185,12 @@
    "category": "meyve"
   },
   {
-   "raw": "İncir Beyaz",
-   "product": "incir",
-   "variety": "Beyaz",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "İncir Siyah",
-   "product": "incir",
-   "variety": "Siyah",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Karpuz",
    "product": "karpuz",
    "variety": "",
    "unit": "kg",
    "min": 60.0,
    "max": 70.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Karpuz Çekirdeksiz",
-   "product": "karpuz",
-   "variety": "Çekirdeksiz",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "meyve"
   },
@@ -305,52 +205,12 @@
    "category": "meyve"
   },
   {
-   "raw": "Kayısı",
-   "product": "kayisi",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Kayısı Çağla",
-   "product": "kayisi",
-   "variety": "Çağla",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Kelek",
-   "product": "kelek",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Kestane",
    "product": "kestane",
    "variety": "",
    "unit": "kg",
    "min": 250.0,
    "max": 400.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Kiraz",
-   "product": "kiraz",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "meyve"
   },
@@ -405,16 +265,6 @@
    "category": "meyve"
   },
   {
-   "raw": "Limon Yatak",
-   "product": "limon",
-   "variety": "Yatak",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Mandalina",
    "product": "mandalina",
    "variety": "",
@@ -431,26 +281,6 @@
    "unit": "kg",
    "min": 15.0,
    "max": 23.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Mandalina Nova",
-   "product": "mandalina",
-   "variety": "Nova",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Mandalina Okitsu",
-   "product": "mandalina",
-   "variety": "Okitsu",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "meyve"
   },
@@ -515,26 +345,6 @@
    "category": "meyve"
   },
   {
-   "raw": "Nektari",
-   "product": "nektarin",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Nektari Çağlası",
-   "product": "nektarin",
-   "variety": "Çağlası",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Portakal Finike",
    "product": "portakal",
    "variety": "Finike",
@@ -555,42 +365,12 @@
    "category": "meyve"
   },
   {
-   "raw": "Portakal Valens",
-   "product": "portakal",
-   "variety": "Valens",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Port Washington Dal",
    "product": "portakal",
    "variety": "Washington dal",
    "unit": "kg",
    "min": 13.0,
    "max": 30.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Portakal Yafa",
-   "product": "portakal",
-   "variety": "Yafa",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Şeftali",
-   "product": "seftali",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "meyve"
   },
@@ -615,42 +395,12 @@
    "category": "meyve"
   },
   {
-   "raw": "Üzüm Beyaz İthal",
-   "product": "uzum",
-   "variety": "Beyaz ithal",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Üzüm Beyaz Topak",
-   "product": "uzum",
-   "variety": "Beyaz topak",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Üzüm Elazığ Topak",
    "product": "uzum",
    "variety": "Elazığ topak",
    "unit": "kg",
    "min": 30.0,
    "max": 38.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Üzüm Parmak Yerli",
-   "product": "uzum",
-   "variety": "Parmak yerli",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "meyve"
   },
@@ -665,32 +415,12 @@
    "category": "meyve"
   },
   {
-   "raw": "Üzüm Red Globe İthal",
-   "product": "uzum",
-   "variety": "Red globe ithal",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Üzüm Siyah",
    "product": "uzum",
    "variety": "Siyah",
    "unit": "kg",
    "min": 30.0,
    "max": 45.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Üzüm Siyah (Dirmit)",
-   "product": "uzum",
-   "variety": "Siyah dirmit",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "meyve"
   },
@@ -705,16 +435,6 @@
    "category": "meyve"
   },
   {
-   "raw": "Vişne",
-   "product": "visne",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
    "raw": "Yaban Mersini",
    "product": "yaban-mersini",
    "variety": "",
@@ -725,102 +445,12 @@
    "category": "meyve"
   },
   {
-   "raw": "Yeni Dünya",
-   "product": "yeni-dunya",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "meyve"
-  },
-  {
-   "raw": "Acur",
-   "product": "acur",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Armudi Mandailna",
-   "product": "armudi",
-   "variety": "Mandailna",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Arnavut Cin Biber",
-   "product": "arnavut",
-   "variety": "Cin biber",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Bakla",
-   "product": "bakla",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
    "raw": "Bal Kabağı",
    "product": "bal-kabagi",
    "variety": "",
    "unit": "kg",
    "min": 20.0,
    "max": 30.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Bamya",
-   "product": "bamya",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Barbunya",
-   "product": "barbunya",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Barkot Mandalin",
-   "product": "barkot",
-   "variety": "Mandalin",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Bezelye",
-   "product": "bezelye",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },
@@ -965,16 +595,6 @@
    "category": "sebze"
   },
   {
-   "raw": "Lahana Brüksel",
-   "product": "bruksel-lahanasi",
-   "variety": "",
-   "unit": "adet",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
    "raw": "Dere Otu",
    "product": "dereotu",
    "variety": "",
@@ -1035,42 +655,12 @@
    "category": "sebze"
   },
   {
-   "raw": "Domates Organik Siyah",
-   "product": "domates",
-   "variety": "Organik siyah",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
    "raw": "Domates Pembe",
    "product": "domates",
    "variety": "Pembe",
    "unit": "kg",
    "min": 80.0,
    "max": 100.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Domates Salçalık",
-   "product": "domates",
-   "variety": "Salçalık",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Domates Turşuluk",
-   "product": "domates",
-   "variety": "Turşuluk",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },
@@ -1095,32 +685,12 @@
    "category": "sebze"
   },
   {
-   "raw": "Enginar",
-   "product": "enginar",
-   "variety": "",
-   "unit": "adet",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
    "raw": "Fasulye",
    "product": "fasulye",
    "variety": "",
    "unit": "kg",
    "min": 60.0,
    "max": 75.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Fasulye Sırık",
-   "product": "fasulye",
-   "variety": "Sırık",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },
@@ -1141,16 +711,6 @@
    "unit": "adet",
    "min": 100.0,
    "max": 100.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Girabolu",
-   "product": "girabolu",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },
@@ -1245,16 +805,6 @@
    "category": "sebze"
   },
   {
-   "raw": "Kıska",
-   "product": "kiska",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
    "raw": "Lahana Beyaz Adet",
    "product": "lahana",
    "variety": "Beyaz adet",
@@ -1331,16 +881,6 @@
    "unit": "adet",
    "min": 50.0,
    "max": 60.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Marul Göbek",
-   "product": "marul",
-   "variety": "Göbek",
-   "unit": "adet",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },
@@ -1425,16 +965,6 @@
    "category": "sebze"
   },
   {
-   "raw": "Patates Taze",
-   "product": "patates",
-   "variety": "Taze",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
    "raw": "Patlıcan Kemer",
    "product": "patlican",
    "variety": "Kemer",
@@ -1481,16 +1011,6 @@
    "unit": "adet",
    "min": 20.0,
    "max": 25.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Pazı Kg",
-   "product": "pazi",
-   "variety": "Kg",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },
@@ -1545,16 +1065,6 @@
    "category": "sebze"
   },
   {
-   "raw": "Salatalık Kornişon",
-   "product": "salatalik",
-   "variety": "Kornişon",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
    "raw": "Salatalık Silor",
    "product": "salatalik",
    "variety": "Silor",
@@ -1581,16 +1091,6 @@
    "unit": "kg",
    "min": 110.0,
    "max": 180.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Sarımsak Taze",
-   "product": "sarimsak",
-   "variety": "Taze",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },
@@ -1635,32 +1135,12 @@
    "category": "sebze"
   },
   {
-   "raw": "Soğan Kuru Taze",
-   "product": "sogan",
-   "variety": "Kuru taze",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
    "raw": "Soğan Mor",
    "product": "sogan",
    "variety": "Mor",
    "unit": "kg",
    "min": 50.0,
    "max": 60.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Soğan Yeşil",
-   "product": "sogan",
-   "variety": "Yeşil",
-   "unit": "bağ",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },
@@ -1731,16 +1211,6 @@
    "unit": "kg",
    "min": 30.0,
    "max": 35.0,
-   "avg": null,
-   "category": "sebze"
-  },
-  {
-   "raw": "Yaprak",
-   "product": "yaprak",
-   "variety": "",
-   "unit": "kg",
-   "min": 0.0,
-   "max": 0.0,
    "avg": null,
    "category": "sebze"
   },

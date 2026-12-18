@@ -268,7 +268,9 @@ def normalize_row(raw_name, unit, low, high, avg, category):
     product, variety = split_name(raw_name)
     if len(product) < 2 or not re.search("[a-z]", product):
         return None  # an abbreviation nobody can read ("E.KULAK"), or a stray number
-    low, high, avg = parse_price(low), parse_price(high), parse_price(avg)
+    # A price of 0 is no price: Kayseri lists every product and puts "0 ₺" on those not sold that day
+    # (since 2026-12-14), and Denizli or Gaziantep sometimes leave a 0 as the lowest price.
+    low, high, avg = (p if p else None for p in map(parse_price, (low, high, avg)))
     if low is None and high is None:
         return None
     if low is None:

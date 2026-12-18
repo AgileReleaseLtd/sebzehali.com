@@ -44,6 +44,11 @@ class Prices(unittest.TestCase):
         self.assertEqual((r["min"], r["max"]), (50.0, 50.0))
         self.assertIsNone(n.normalize_row("Domates", "Kg", None, None, None, "sebze"))
 
+    def test_row_treats_zero_as_no_price(self):
+        self.assertIsNone(n.normalize_row("Badem Çağla", "Kg", "0 ₺", "0 ₺", None, "meyve"))  # Kayseri: not sold
+        r = n.normalize_row("Kuru Patlıcan", "Kg", "0", "200", "0", "sebze")
+        self.assertEqual((r["min"], r["max"], r["avg"]), (200.0, 200.0, None))
+
     def test_units(self):
         self.assertEqual(n.normalize_unit("(Adet)"), "adet")
         self.assertEqual(n.normalize_unit("Demet"), "bağ")
