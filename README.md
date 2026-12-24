@@ -29,7 +29,9 @@ static website. Python 3 standard library only; no database, no server.
 
 ## To do
 
-Open tasks are listed in `todo/todo.md`, with one file per task in `todo/items/`.
+Open tasks live in the private repo `AgileReleaseLtd/todo`, in its `sebzehali/` folder (`todo.md`, with one
+file per task in `items/`). This repo is public, so plans and notes are kept out of it. Never add a `todo/` folder
+here again.
 
 ## Sources
 
