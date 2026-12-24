@@ -1,0 +1,58 @@
+{
+ "city": "bandirma",
+ "date": "2026-12-24",
+ "source": "https://halvepazarfiyatlari.balikesir.bel.tr/SebzeMeyveHal",
+ "fetched_at": "2026-12-24T12:26:52+00:00",
+ "items": [
+  {
+   "raw": "Bako",
+   "product": "bako",
+   "variety": "",
+   "unit": "kasa",
+   "min": 700.0,
+   "max": 1000.0,
+   "avg": null,
+   "category": "balik"
+  },
+  {
+   "raw": "Çinekop",
+   "product": "cinekop",
+   "variety": "",
+   "unit": "kasa",
+   "min": 5500.0,
+   "max": 5500.0,
+   "avg": null,
+   "category": "balik"
+  },
+  {
+   "raw": "İstavrit",
+   "product": "istavrit",
+   "variety": "",
+   "unit": "kasa",
+   "min": 800.0,
+   "max": 800.0,
+   "avg": null,
+   "category": "balik"
+  },
+  {
+   "raw": "Karides",
+   "product": "karides",
+   "variety": "",
+   "unit": "kasa",
+   "min": 1500.0,
+   "max": 1500.0,
+   "avg": null,
+   "category": "balik"
+  },
+  {
+   "raw": "Sardalya",
+   "product": "sardalya",
+   "variety": "",
+   "unit": "kasa",
+   "min": 1000.0,
+   "max": 1000.0,
+   "avg": null,
+   "category": "balik"
+  }
+ ]
+}
