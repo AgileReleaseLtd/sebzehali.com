@@ -1,0 +1,28 @@
+{
+ "city": "bandirma",
+ "date": "2026-12-29",
+ "source": "https://halvepazarfiyatlari.balikesir.bel.tr/SebzeMeyveHal",
+ "fetched_at": "2026-12-29T13:31:15+00:00",
+ "items": [
+  {
+   "raw": "Hamsi",
+   "product": "hamsi",
+   "variety": "",
+   "unit": "kasa",
+   "min": 3000.0,
+   "max": 3000.0,
+   "avg": null,
+   "category": "balik"
+  },
+  {
+   "raw": "Sardalya",
+   "product": "sardalya",
+   "variety": "",
+   "unit": "kasa",
+   "min": 1500.0,
+   "max": 1500.0,
+   "avg": null,
+   "category": "balik"
+  }
+ ]
+}
