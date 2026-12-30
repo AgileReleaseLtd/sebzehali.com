@@ -1,0 +1,38 @@
+{
+ "city": "bandirma",
+ "date": "2026-12-30",
+ "source": "https://halvepazarfiyatlari.balikesir.bel.tr/SebzeMeyveHal",
+ "fetched_at": "2026-12-30T12:50:06+00:00",
+ "items": [
+  {
+   "raw": "Bako",
+   "product": "bako",
+   "variety": "",
+   "unit": "kasa",
+   "min": 800.0,
+   "max": 1000.0,
+   "avg": null,
+   "category": "balik"
+  },
+  {
+   "raw": "Hamsi",
+   "product": "hamsi",
+   "variety": "",
+   "unit": "kasa",
+   "min": 3000.0,
+   "max": 3000.0,
+   "avg": null,
+   "category": "balik"
+  },
+  {
+   "raw": "Karides",
+   "product": "karides",
+   "variety": "",
+   "unit": "kasa",
+   "min": 2000.0,
+   "max": 2000.0,
+   "avg": null,
+   "category": "balik"
+  }
+ ]
+}
